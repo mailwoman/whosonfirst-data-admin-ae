@@ -9,7 +9,19 @@
     "geom:bbox":"55.63211,25.31532,55.63211,25.31532",
     "geom:latitude":25.31532,
     "geom:longitude":55.63211,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Al Sajaah",
+    "gn:country_code":"AE",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118438,
+    "gn:latitude":25.31532,
+    "gn:longitude":55.63211,
+    "gn:modification_date":"2024-10-28",
+    "gn:name":"Al Sajaah",
     "gn:population":53079,
+    "gn:timezone":"Asia/Dubai",
     "iso:country":"AE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171391 (Sharjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118438: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118438"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092704,
-    "wof:lastmodified":1795747229,
+    "wof:lastmodified":1795932319,
     "wof:name":"Al Sajaah",
     "wof:parent_id":421171391,
     "wof:placetype":"locality",
