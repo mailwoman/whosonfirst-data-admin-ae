@@ -26,6 +26,12 @@
     "lbl:bbox":"54.17626,22.98848,54.21626,23.02848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817220906356: \"8044c98d-aecd-4cf5-87ca-df5a36237665\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":292816
+        "gn:id":292816,
+        "ovtr:id":"8044c98d-aecd-4cf5-87ca-df5a36237665"
     },
     "wof:country":"AE",
     "wof:geomhash":"07b274a3dc15c30c8b034640151c8245",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260192477,
-    "wof:lastmodified":1663973682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Khis",
     "wof:parent_id":1376826403,
     "wof:placetype":"locality",

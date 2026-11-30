@@ -13,6 +13,12 @@
     "lbl:bbox":"53.775585,23.106573,53.815585,23.146573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506837001551: \"6b456dda-61fe-454e-8d5c-805d289bf7b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":55872912,
+        "ovtr:id":"6b456dda-61fe-454e-8d5c-805d289bf7b7",
         "qs_pg:id":1091807
     },
     "wof:country":"AE",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":421188275,
-    "wof:lastmodified":1663973902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muzeera",
     "wof:parent_id":1376826403,
     "wof:placetype":"locality",

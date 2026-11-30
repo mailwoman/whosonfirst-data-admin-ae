@@ -26,6 +26,12 @@
     "lbl:bbox":"56.09046,25.48841,56.13046,25.52841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143390894006: \"2d9bbc56-68fd-41fa-86cc-b1cb0bc80953\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":291299
+        "gn:id":291299,
+        "ovtr:id":"2d9bbc56-68fd-41fa-86cc-b1cb0bc80953"
     },
     "wof:country":"AE",
     "wof:geomhash":"b99457a6f14c0dff41dd2cf0a8ed6f5e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293206523,
-    "wof:lastmodified":1663973739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mu`taridah",
     "wof:parent_id":1376833611,
     "wof:placetype":"locality",
